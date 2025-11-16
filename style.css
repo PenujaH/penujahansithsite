@@ -1,0 +1,105 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    display: flex;
+    justify-content: center;
+    font-family: "STIX Two Text", serif;
+    color: black;
+    background-color: white;
+    padding: 40px 30px 60px 30px;
+}
+
+main{
+    max-width: 600px;
+}
+
+h6{
+    font-size: 20px;
+    font-weight: 500;
+    margin-bottom: 20px;
+}
+
+.underline{
+    color: black;
+    text-decoration: underline;
+    text-underline-offset: 5px;
+    text-decoration-thickness: 1px;
+    text-decoration-color: #737373;
+}
+
+p{
+    line-height: 1.4;
+    font-size: 17px;
+}
+
+.list{
+    margin-left: 13px;
+    list-style-type: square;
+}
+
+.list li::marker{
+    color: #737373;
+}
+
+.list li{
+    text-decoration: underline;
+    text-underline-offset: 5px;
+    text-decoration-thickness: 1px;
+    text-decoration-color: #737373;
+    margin-bottom: 5px;
+}
+
+
+.portfolio{
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    justify-content: space-evenly;
+    gap: 10px;
+
+}
+
+.column{
+    display: flex;
+    flex-direction: column;
+    width: 90vw;
+}
+
+.column img{
+    width: 100%;
+    height: auto;
+    margin-bottom: 5px;
+}
+
+.genre-list{
+    display: flex;
+    gap: 30px;
+    font-style: italic;
+    font-size: 16px;
+    list-style: none;
+    margin-bottom: 30px;
+}
+
+.genre-list li a{
+    color: white;
+    text-decoration: none;
+}
+
+@media (min-width: 600px) {
+    .portfolio{
+        flex-direction: row;
+    }
+
+    .column{
+        width: 32vw;
+    }
+}
+
+@media (min-width: 800px) {
+    body{
+        margin-top: 60px;
+    }
+}

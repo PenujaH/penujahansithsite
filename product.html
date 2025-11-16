@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Penuja Hansith</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=STIX+Two+Text:ital,wght@0,400..700;1,400..700&display=swap" rel="stylesheet">
+
+    <!-- AOS -->
+    <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css">
+
+    <!-- GLightbox -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/glightbox/dist/css/glightbox.min.css">
+  </head>
+
+  <body style="background-color: black; display: flex; flex-direction: column; align-items: center;">
+
+    <ul class="genre-list">
+        <li><a href="street.html">Street</a></li>
+        <li><a href="product.html">Product</a></li>
+        <li><a href="">Wildlife</a></li>
+        <li><a href="">Landscape</a></li>
+    </ul>
+
+    <div class="portfolio">
+
+        <div class="column">
+            <a href="photos/IMG_8955 copy.jpg" class="glightbox" data-gallery="gallery2">
+                <img src="photos/IMG_8955 copy.jpg" data-aos="fade-up">
+            </a>
+
+            <a href="photos/IMG_8973 copy.jpg" class="glightbox" data-gallery="gallery2">
+                <img src="photos/IMG_8973 copy.jpg" data-aos="fade-up" data-aos-delay="150">
+            </a>
+        </div>
+
+        <div class="column">
+            <a href="photos/IMG_9201 copy.jpg" class="glightbox" data-gallery="gallery2">
+                <img src="photos/IMG_9201 copy.jpg" data-aos="fade-up">
+            </a>
+
+            <a href="photos/IMG_8975 copy.jpg" class="glightbox" data-gallery="gallery2">
+                <img src="photos/IMG_8975 copy.jpg" data-aos="fade-up" data-aos-delay="150">
+            </a>
+        </div>
+
+        <div class="column">
+            <a href="photos/IMG_8982 copy.jpg" class="glightbox" data-gallery="gallery2">
+                <img src="photos/IMG_8982 copy.jpg" data-aos="fade-up">
+            </a>
+        </div>
+
+    </div>
+
+    <!-- SCRIPTS -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/glightbox/dist/js/glightbox.min.js"></script>
+
+    <script>
+      AOS.init({
+        duration: 900,
+        easing: 'ease-in-out',
+        once: true
+      });
+
+      const lightbox = GLightbox({
+        touchNavigation: true,
+        loop: true,
+        closeButton: true,
+        zoomable: true
+      });
+    </script>
+
+  </body>
+</html>
