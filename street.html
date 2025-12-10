@@ -1,67 +1,79 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Penuja Hansith</title>
-
-    <link rel="stylesheet" href="style.css">
-
-    <!-- Google Fonts -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=STIX+Two+Text:ital,wght@0,400..700;1,400..700&display=swap" rel="stylesheet">
-
-    <!-- AOS -->
-    <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css">
-
-    <!-- GLightbox -->
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/glightbox/dist/css/glightbox.min.css">
-  </head>
-
-  <body style="background-color: black; display: flex; flex-direction: column; align-items: center;">
-
-    <!-- NAVIGATION -->
-    <ul class="genre-list">
-      <li><a href="street.html">Street</a></li>
-      <li><a href="product.html">Product</a></li>
-      <li><a href="">Wildlife</a></li>
-      <li><a href="">Landscape</a></li>
-    </ul>
-
-    <!-- PORTFOLIO -->
-    <div class="portfolio">
-
-      <div class="column">
-        <a href="photos/IMG_9119 copy.jpg" class="glightbox" data-gallery="gallery1">
-          <img src="photos/IMG_9119 copy.jpg" data-aos="fade-up">
-        </a>
-
-        <a href="photos/IMG_9146 copy.jpg" class="glightbox" data-gallery="gallery1">
-          <img src="photos/IMG_9146 copy.jpg" data-aos="fade-up" data-aos-delay="150">
-        </a>
-      </div>
-
-      <div class="column">
-        <a href="photos/IMG_9193 copy.jpg" class="glightbox" data-gallery="gallery1">
-          <img src="photos/IMG_9193 copy.jpg" data-aos="fade-up">
-        </a>
-      </div>
-
-      <div class="column">
-        <a href="photos/IMG_9159 copy.jpg" class="glightbox" data-gallery="gallery1">
-          <img src="photos/IMG_9159 copy.jpg" data-aos="fade-up">
-        </a>
-      </div>
-
-    </div>
-
-    <!-- SCRIPTS -->
-    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
-    <script src="https://cdn.jsdelivr.net/npm/glightbox/dist/js/glightbox.min.js"></script>
-
-    <script>
-      AOS.init({
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1" name="viewport"/>
+  <title>
+   Penuja Hansith
+  </title>
+  <link href="style.css" rel="stylesheet"/>
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com" rel="preconnect"/>
+  <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+  <link href="https://fonts.googleapis.com/css2?family=STIX+Two+Text:ital,wght@0,400..700;1,400..700&amp;display=swap" rel="stylesheet"/>
+  <!-- AOS -->
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet"/>
+  <!-- GLightbox -->
+  <link href="https://cdn.jsdelivr.net/npm/glightbox/dist/css/glightbox.min.css" rel="stylesheet"/>
+ </head>
+ <body style="background-color: black; display: flex; flex-direction: column; align-items: center;">
+  <!-- NAVIGATION -->
+  <ul class="genre-list">
+   <li>
+    <a href="street.html">
+     Street
+    </a>
+   </li>
+   <li>
+    <a href="product.html">
+     Product
+    </a>
+   </li>
+   <li>
+    <a href="">
+     Wildlife
+    </a>
+   </li>
+   <li>
+    <a href="">
+     Landscape
+    </a>
+   </li>
+  </ul>
+  <!-- PORTFOLIO -->
+  <div class="portfolio">
+   <div class="column">
+    <a class="glightbox" data-gallery="gallery1" href="photos/M_The Man in the Middle_01_Penuja H De Fonseka.jpg">
+     <img data-aos="fade-up" src="photos/M_The Man in the Middle_01_Penuja H De Fonseka.jpg"/>
+    </a>
+    <a class="glightbox" data-gallery="gallery1" href="photos/C_Stillness in the Loud_01_Penuja H De Fonseka.jpg">
+     <img data-aos="fade-up" data-aos-delay="150" src="photos/C_Stillness in the Loud_01_Penuja H De Fonseka.jpg"/>
+    </a>
+    <a class="glightbox" data-gallery="gallery1" href="photos/C_Contemplation_04_Penuja H De Fonseka.jpg">
+     <img src="photos/C_Contemplation_04_Penuja H De Fonseka.jpg"/>
+    </a>
+   </div>
+   <div class="column">
+    <a class="glightbox" data-gallery="gallery1" href="photos/M_The Load of the Day_02_Penuja H De Fonseka.jpg">
+     <img data-aos="fade-up" src="photos/M_The Load of the Day_02_Penuja H De Fonseka.jpg"/>
+    </a>
+    <a class="glightbox" data-gallery="gallery1" href="photos/C_Between Two Burdens_02_Penuja H De Fonseka.jpg">
+     <img data-aos="fade-up" src="photos/C_Between Two Burdens_02_Penuja H De Fonseka.jpg"/>
+    </a>
+   </div>
+   <div class="column">
+    <a class="glightbox" data-gallery="gallery1" href="photos/M_The Umbrella Vendor_03_Penuja H De Fonseka.jpg">
+     <img data-aos="fade-up" src="photos/M_The Umbrella Vendor_03_Penuja H De Fonseka.jpg"/>
+    </a>
+   </div>
+  </div>
+  <!-- SCRIPTS -->
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js">
+  </script>
+  <script src="https://cdn.jsdelivr.net/npm/glightbox/dist/js/glightbox.min.js">
+  </script>
+  <script>
+   AOS.init({
         duration: 900,
         easing: 'ease-in-out',
         once: true
@@ -73,7 +85,6 @@
         closeButton: true,
         zoomable: true,
       });
-    </script>
-
-  </body>
+  </script>
+ </body>
 </html>
